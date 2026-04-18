@@ -1,0 +1,9 @@
+# Pro Calculator - зависимости
+# Основные библиотеки (встроены в Python): tkinter, sys, os, json, re, math
+
+# Для упаковки/установки
+setuptools>=65.0.0
+
+# Опционально: для построения графиков
+# matplotlib>=3.7.0
+# numpy>=1.24.0
